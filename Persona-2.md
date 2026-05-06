@@ -1,4 +1,4 @@
-## Persona 2
+## Persona 2: David
 
 ### Context & Role
 
@@ -14,12 +14,19 @@ David is a 21-year-old undergraduate student subscribed to the Healthy Eating Se
 
 ### Goals & Success
 
-Improve eating habits while maintaining a manageable student lifestyle. 
+Goals:
 * To log meals quickly (under 30 seconds per entry) 
 * To clearly see daily calorie and nutrient balance 
 * To understand if he meets recommended guidelines 
 * To find affordable, easy-to-cook recipes 
 * To track improvements over time 
+
+Success:
+* Consistently logs meals without disrupting his routine  
+* Reduces reliance on takeaway and instant food  
+* Stays within a healthy calorie and nutrient range most days  
+* Feels more confident understanding his diet  
+* Builds sustainable, budget-friendly eating habit
 
 ### Constraints & Non-Goals
 
@@ -36,10 +43,28 @@ Non-goals:
 * Does not want a complicated professional dashboard  
 
 ## User Stories
-* As a student, I can easily and quickly record my dietary intake. This enables me to continuously monitor my dietary status without disrupting my daily routine. 
-  * Suppose I am currently on the diet record page and I add a meal, then this record should be saved with just a few clicks. 
-  * Suppose I have several meals in a day. When I view the summary record for today, all the records should be clearly displayed and arranged in chronological order. 
-* As a student, I can view the daily nutritional overview, which allows me to determine if I am meeting the dietary standards. 
-* As a student, I can view the nutritional data trend for the week, enabling me to track the changes in various indicators over time without having to manually check each data record one by one. 
-* As a student, I can search for recipes based on ingredients, allowing me to cook affordable meals using the available ingredients. 
-* As a student, I can receive brief and inspiring feedback, which gives me more motivation to maintain healthy living habits. 
+
+### 1. Quick Meal Logging
+As a student,  
+I want to easily and quickly record my dietary intake,  
+So that I can monitor my diet without disrupting my routine.    
+
+### 2. Daily Overview
+As a student,  
+I want to view a daily nutritional overview,  
+So that I can determine if I am meeting dietary standards. 
+
+### 3. Weekly Trends
+As a student,  
+I want to view weekly nutritional trends,  
+So that I can track changes over time without checking individual entries.  
+
+### 4. Affordable Recipes
+As a student,  
+I want to search for recipes based on available ingredients,  
+So that I can cook affordable meals.  
+
+### 5. Motivational Feedback
+As a student,  
+I want to receive brief and encouraging feedback,  
+So that I stay motivated to maintain healthy habits.

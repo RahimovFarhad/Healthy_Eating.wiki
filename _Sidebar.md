@@ -6,7 +6,7 @@
 * Personas and User Stories
 * Database Schema
 * Wireframe Schema
-* [Minutes of Meeting and Retrospective](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Minutes-of-Meeting)
+* [Minutes of Meeting and Retrospective](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Minutes-of-Meeting-and-Retrospective)
 
 ## Source Code ##
 

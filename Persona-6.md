@@ -1,6 +1,6 @@
 # Persona 6: Daniel
 
-## Background
+## Context & Role
 Daniel is a university student who has experienced gradual weight gain over the past two years due to irregular eating habits, late-night snacking, and limited physical activity. He does not engage in gym culture and finds it intimidating.
 
 Recently, after noticing lower energy levels and reduced confidence, Daniel decided to focus on losing weight. His goal is not to become muscular, but to reduce body fat gradually and feel more comfortable in daily life. However, he lacks nutritional knowledge and struggles to stay consistent.

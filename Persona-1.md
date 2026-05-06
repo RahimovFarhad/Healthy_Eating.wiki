@@ -1,39 +1,66 @@
-## Persona 1
+# Persona 1: Leslie
 
-### Context & Role
+## Context & Role
 
-Leslie is a registered dietitian who works in a private clinic contracted with Healthy Eating Service. She has been assigned 35 subscribers whose food diaries must be monitored weekly and given advice. She needs an efficient way to review their dietary trends and provide structured feedback. 
-  
-### Pain Points
+Leslie is a registered dietitian responsible for monitoring and advising 35 subscribers through the Healthy Eating Service. She reviews food diaries weekly and provides evidence-based nutritional guidance.
 
-* Reviewing individual food diets and trends manually is time-consuming 
-* Repeats the same advice to many clients 
-* Uses spreadsheets and handwritten notes inconsistently to track progress 
+Her workflow requires efficiency, accuracy, and strict adherence to UK dietary guidelines. She must quickly identify at-risk clients and provide structured, trackable feedback while maintaining data confidentiality.
 
-### Goals & Success
+## Pain Points
+- Limited time to review each client’s data  
+- Difficult to extract insights from large volumes of food diary entries  
+- Manual review of meals is inefficient and time-consuming  
+- Needs clear visibility of nutritional gaps (e.g., low zinc intake)  
+- Tracking client progress over time is not streamlined  
 
-Efficiently monitor client diets, provide clear and evidence-based nutritional recommendations: 
-* To view a client’s periodic nutrition trends in under 2 minutes 
-* To see clear indicators of guideline compliance (e.g., low zinc consumed) 
-* To send structured, personalised feedback, and keep track of them 
-* Tracking the improvement over time 
+## Goals & Success Criteria
 
-### Constraints & Non-Goals
+### Goals
+- Efficiently monitor multiple client diets  
+- Provide clear, evidence-based recommendations  
+- Quickly identify at-risk clients  
+- Track client progress over time  
 
-Constraints:
-* Limited review time per client (25-30 minutes per customer weekly) 
-* Each recommendation must align with NHS / UK dietary guidelines 
-* Low tolerance for any data leaks: user data must remain secure and confidential
+### Success
+- Can review a client’s nutritional trends in under 2 minutes  
+- Sees clear indicators of guideline compliance  
+- Sends structured, personalised feedback efficiently  
+- Maintains organised records of client communication  
 
-Non-goals:
-* Doesn’t want to get a notification each time a subscriber makes a new entry 
-* Doesn’t want to scroll through user entries meal-by-meal to have some insights
+## Constraints & Non-Goals
+
+### Constraints
+- Limited review time (25–30 minutes per client weekly)  
+- Recommendations must align with NHS / UK dietary guidelines  
+- High requirement for data privacy and security  
+
+### Non-Goals
+- Does not want notifications for every user entry  
+- Does not want to manually review meals one-by-one  
 
 ## User Stories
-* As a registered dietitian, I can view all my subscribed clients in a structured dashboard with their risk flags, so that I can quickly define who needs an urgent attention 
-* Given a user exceeded the risk threshold, when I open the dashboard, then that client should clearly be flagged as high-risk 
-* Given multiple users exceeded their risk thresholds, when I open the dashboard, the clients should be sorted by their risk levels 
-* As a registered dietitian, I can view weekly and monthly nutrient trends for an individual client, so that I can quickly identify patterns without checking each entry manually 
-* As a registered dietitian, I can send structured and trackable feedback and recommendations, so that I can provide professional guidance and keep a clear record of communication 
-* As a registered dietitian, I can set nutritional targets and goals for a client, so that I can quickly identify if they are compliant with their diets 
-* As a registered dietitian, I can search and assign recipes for a client, so that I can make it easier for the clients to keep their diets 
+
+### 1. Client Overview Dashboard
+As a registered dietitian,  
+I want to view all subscribed clients in a structured dashboard with risk flags,  
+So that I can quickly identify who needs urgent attention.  
+
+### 2. Trend Analysis
+As a registered dietitian,  
+I want to view weekly and monthly nutrient trends for each client,  
+So that I can identify patterns without reviewing every entry.  
+
+### 3. Structured Feedback
+As a registered dietitian,  
+I want to send structured and trackable feedback,  
+So that I can provide professional guidance and maintain records.  
+
+### 4. Goal Setting
+As a registered dietitian,  
+I want to set nutritional targets for clients,  
+So that I can quickly assess compliance.  
+
+### 5. Recipe Assignment
+As a registered dietitian,  
+I want to search and assign recipes,  
+So that clients can more easily follow dietary recommendations.  

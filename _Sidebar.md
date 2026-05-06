@@ -4,6 +4,14 @@
 
 ## Planning ##
 * Personas and User Stories
+  * [Persona 1](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
+  * [Persona 2](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
+  * [Persona 3](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
+  * [Persona 4](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
+  * [Persona 5](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
+  * [Persona 6](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
+  * [Persona 7](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
+  * [Persona 8](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
 * Database Schema
 * Wireframe Schema
 * [Minutes of Meeting and Retrospective](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Minutes-of-Meeting-and-Retrospective)

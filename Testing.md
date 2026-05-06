@@ -20,3 +20,32 @@ The testing work focused on both successful cases and error cases. This included
 | Client | `tests/client/client.test.js`, `tests/client/client.controller.unit.test.js`, `tests/client/client.service.unit.test.js` | Tests client-professional relationships, invitations, messages, shared recipes, and authorisation checks. |
 | Professional | `tests/professional/professional.test.js`, `tests/professional/professional.controller.unit.test.js`, `tests/professional/professional.service.unit.test.js` | Tests professional-side functions such as client management, invitations, messages, and recipe sharing. |
 | Meal Plans | `tests/meal-plans/meal-plans.controller.unit.test.js`, `tests/meal-plans/meal-plans.service.unit.test.js`, `tests/meal-plans/meal-plans.validator.unit.test.js` | Tests meal plan controller, service, and validation behaviour. |
+
+
+## Automated Testing Tools and Commands
+
+The backend tests were written using Jest. API route tests also used Supertest to send HTTP requests to the Express application and check the returned status codes and response bodies.
+
+The backend project uses the following test command in `backend/package.json`:
+
+`npm test`
+
+This command runs Jest using:
+
+`node --experimental-vm-modules ./node_modules/jest/bin/jest.js --watchman=false --runInBand`
+
+The `--experimental-vm-modules` option is used because the backend uses ES modules. The `--runInBand` option runs the tests sequentially, which helps avoid issues caused by shared test setup or database state.
+
+To run all backend tests, the command should be run from the `backend` folder:
+
+`cd backend`
+
+`npm test`
+
+Individual test files can also be run when debugging a specific module. For example:
+
+`npm test -- tests/diary/diary.service.unit.test.js`
+
+or:
+
+`npm test -- tests/diary/diary.test.js`

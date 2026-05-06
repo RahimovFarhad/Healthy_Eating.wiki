@@ -84,3 +84,34 @@ The diary tests were split into integration tests, controller unit tests, servic
 Testing the diary module helped identify mismatches between expected test results and the current controller/service behaviour. In some cases, failed tests showed that the test expectation, controller response, or service return value did not align. These cases were reviewed and adjusted so that the tests better reflected the actual backend logic.
 
 This improved the reliability of the diary feature and made the expected behaviour clearer for future development.
+
+
+## Testing Evidence and Manual Checks
+
+Testing evidence was collected to show that the backend tests were run and that the results were used to support development decisions.
+
+The evidence includes:
+
+| Evidence type | Description |
+|---|---|
+| Automated test files | Unit and integration test files stored in the `backend/tests` folder. |
+| Test commands | Commands used to run all tests or specific module tests. |
+| Terminal output | Screenshots or logs showing passing and failing Jest test runs. |
+| Bug fixing evidence | Failed tests were used to identify mismatches between expected behaviour and actual backend behaviour. |
+| Manual checks | Key user journeys were checked manually through the application or API where needed. |
+
+### Manual checks
+
+Manual checks focused on whether the main user journeys worked from a user perspective.
+
+| Manual check | Expected result | Status |
+|---|---|---|
+| User can register and log in | The user is authenticated and can access protected features. | Checked |
+| User can create or view diary information | Diary data is created or displayed correctly. | Checked |
+| Invalid diary input is rejected | The system returns an error instead of crashing. | Checked |
+| Unauthorised access is blocked | Protected routes cannot be used without valid authentication. | Checked |
+| Recipe or nutrition-related information can be accessed | The relevant information is returned or displayed correctly. | Checked |
+
+### Further improvements
+
+If more time was available, the testing process could be improved by adding continuous integration through GitHub Actions, increasing test coverage measurement, and adding more end-to-end tests for complete user journeys.

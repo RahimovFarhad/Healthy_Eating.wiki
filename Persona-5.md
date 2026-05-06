@@ -1,6 +1,6 @@
 # Persona 5: Olivia
 
-## Overview
+## Context & Role
 
 Olivia is a busy working professional in a high-pressure startup environment. Her demanding schedule often leads to skipped meals or reliance on convenient but unhealthy food options. Due to ongoing stress, she has developed inconsistent eating habits and supplements her diet with artificial nutrients to compensate.
 

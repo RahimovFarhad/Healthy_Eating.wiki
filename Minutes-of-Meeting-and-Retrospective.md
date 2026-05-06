@@ -59,7 +59,6 @@
 * Time: 14:00-14:30
 * Where: Bragg 2.23
 * Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
-* Minute-taker: Collectively
 
 ### Agenda Summary
 * Project mark scheme clarifications
@@ -88,6 +87,7 @@
 * Wireframe structure
 
 ### Discussion Points
+* Filtered user stories to remove repetition
 * Discuss about sprint 1 and set goals for next sprint (sprint 2)
 * Discussion about wireframe structure (e.g., homepage, various dashboards for default user, client and professional)
 * Defined testing frameworks
@@ -100,10 +100,91 @@
   * Defined necessary endpoints for sprint 1
 
 ### Follow-up Actions
+* Start sprint 1
 * Frontend
   * Refinements on wireframes
   * Start on actual website 
 * Backend
   * Add endpoints for food diary and nutritional overview
   * Find a database or API to pull nutritional data of foods
+* Tests
+  * Diary and auth integration tests required
+  * Diary unit tests (service, controller and validation) required
 
+## Meeting 4
+* Date: 11th March, 2026
+* Time: 11:00-11:33
+* Where: Bragg 2.07
+* Meeting Attendees: Mimi W., Farhad R., Alexander N.
+* Minute-taker: Alexander N.
+
+### Agenda Summary
+* Discuss about progress of sprint 1
+
+### Discussion Points
+* Discussed about current progress over past week (both frontend and backend)
+  * Farhad:
+    * Implementation of goals module
+    * Database schema using Prisma
+  * Alex:
+    * Showed refined UI wireframe
+  * Mimi:
+    * Backend code for diary routes
+* Backend team discussed future milestones from project schema
+* Started discussions on integrating front and backend logic
+* Resolved simple code issues as a group
+* Planned out sprint 2
+* Discussed about backend documentation
+
+### Follow-up Actions
+* Frontend: Develop a user dashboard
+* Backend: Documentation and continue working on the code
+* Testing: continue working on diary and auth integration tests
+
+## Meeting 5
+* Date: 18th March, 2026
+* Time: 11:15-11:58
+* Where: Bragg 2.07
+* Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
+* Minute-taker: Dingchen M.
+
+### Agenda Summary
+* Fix some issues during sprint 1
+* Start sprint 2
+
+### Discussion Points
+* Backend members solved merge conflict in diary module
+* Discussed about the user dashboard front-page based on UI wireframe seen in meeting 4
+
+### Follow-up Actions
+* Backend continue developing the modules
+* Frontend continue working on developing features
+
+## Meeting 6 (Retrospective Meeting)
+* Date: 23rd March, 2026
+* Time: 14:00-14:49
+* Where: Bragg 2.07
+* Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
+* Note-taker: Mimi W.
+
+### Agenda Summary
+* Progress on frontend and backend code
+* Documentation
+* Linting
+
+### What Went Well
+* Frontend and backend have a working code
+* Frontend website pages are implemented
+* Diary and goals modules have been implemented in backend
+
+### What Didn't
+* Need to connect frontend and backend logic
+* Backend still requires some feature implementations
+* Deployment of backend 
+
+### Next improvement actions
+* Linter - checking code standards
+* Unit tests for more backend modules
+* Continue working on documentation 
+* Continue on refining pages in frontend
+* Continue implementing the other backend features 

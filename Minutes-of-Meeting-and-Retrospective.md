@@ -188,3 +188,75 @@
 * Continue working on documentation 
 * Continue on refining pages in frontend
 * Continue implementing the other backend features 
+
+## Meeting 7 (TODO)
+* Date: 28th April, 2026
+* Time: 12:00-12:53
+* Where: Bragg 2.07
+* Meeting Attendees: Mimi W., Alexander N., Dingchen M.
+* Minute-taker: Alexander N.
+
+### Agenda Summary
+* Catch up in-person after Easter break about frontend and backend progress
+
+### Discussion Points
+* Frontend page shown in discussion
+* Attendees tested out the website and provided feedback
+
+### Follow-up Actions
+
+## Meeting 8 (TODO)
+* Date: 30th April, 2026
+* Time: 13:00-13:53
+* Where: Bragg 2.07
+* Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
+* Minute-taker: Farhad R.
+
+### Agenda Summary
+* Backend development on new features
+* Testing and refinement
+* Documentation
+
+### Discussion Points
+
+### Follow-up Actions
+
+## Meeting 9 (TODO)
+* Date: 4th May, 2026
+* Time: 14:10-15:50
+* Where: Edward Boyle Library
+* Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
+* Minute-taker: Dingchen M.
+
+### Agenda Summary
+
+### Discussion Points
+
+### Follow-up Actions
+
+## Meeting 10 (TODO)
+* Date: 4th May, 2026
+* Time: 14:10-15:50
+* Where: Edward Boyle Library
+* Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
+* Minute-taker: Mimi W.
+
+### Agenda Summary
+
+### Discussion Points
+
+### Follow-up Actions
+
+## Meeting 11 (TODO)
+* Date: 6th May, 2026
+* Time: 
+* Where: Bragg 2.07
+* Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
+* Minute-taker: Farhad R.
+
+### Agenda Summary
+* Finalising any loose-ends
+
+### Discussion Points
+
+### Follow-up Actions

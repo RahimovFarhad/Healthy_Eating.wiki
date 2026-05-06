@@ -49,3 +49,38 @@ Individual test files can also be run when debugging a specific module. For exam
 or:
 
 `npm test -- tests/diary/diary.test.js`
+
+
+## Diary Testing
+
+The diary module was tested in more detail because it is one of the core user journeys of the GoodFood system. Users need to record meals, add food items, view diary entries, and check nutrition summaries. Therefore, both API-level behaviour and internal backend logic were tested.
+
+The diary tests were split into integration tests, controller unit tests, service unit tests, and validator unit tests. This helped check different layers of the backend separately.
+
+| Test file | Purpose |
+|---|---|
+| `tests/diary/diary.test.js` | Tests diary API routes through HTTP requests. |
+| `tests/diary/diary.controller.unit.test.js` | Tests how the diary controller handles requests, responses, and service errors. |
+| `tests/diary/diary.service.unit.test.js` | Tests the diary service logic, including successful results and null/error cases. |
+| `tests/diary/diary.validator.unit.test.js` | Tests diary input validation, including missing fields, invalid IDs, invalid dates, and invalid meal data. |
+
+### Diary behaviours tested
+
+| Behaviour tested | Expected result |
+|---|---|
+| Create a diary entry with valid input | A new diary entry is created successfully. |
+| Create a diary entry with missing or invalid input | The request is rejected with an appropriate error response. |
+| List diary entries | The user’s diary entries are returned. |
+| Get a diary entry by ID | The correct diary entry is returned if it exists. |
+| Get a nutrition summary | A nutrition summary is returned for valid request data. |
+| Add a diary entry item | The item is added to the selected diary entry. |
+| Update a diary entry item | The item is updated correctly when valid data is provided. |
+| Delete a diary entry item | The item is removed or an appropriate response is returned. |
+| Handle non-existing diary entries or items | The system returns a controlled error or null result rather than crashing. |
+| Access diary routes without authorisation | The request is rejected. |
+
+### Why this was useful
+
+Testing the diary module helped identify mismatches between expected test results and the current controller/service behaviour. In some cases, failed tests showed that the test expectation, controller response, or service return value did not align. These cases were reviewed and adjusted so that the tests better reflected the actual backend logic.
+
+This improved the reliability of the diary feature and made the expected behaviour clearer for future development.

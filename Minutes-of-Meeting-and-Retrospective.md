@@ -226,19 +226,6 @@
 * Time: 14:10-15:50
 * Where: Edward Boyle Library
 * Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
-* Minute-taker: Dingchen M.
-
-### Agenda Summary
-
-### Discussion Points
-
-### Follow-up Actions
-
-## Meeting 10 (TODO)
-* Date: 4th May, 2026
-* Time: 14:10-15:50
-* Where: Edward Boyle Library
-* Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
 * Minute-taker: Mimi W.
 
 ### Agenda Summary
@@ -247,7 +234,7 @@
 
 ### Follow-up Actions
 
-## Meeting 11 (TODO)
+## Meeting 10 (TODO)
 * Date: 6th May, 2026
 * Time: 
 * Where: Bragg 2.07

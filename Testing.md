@@ -30,16 +30,16 @@ The testing strategy was designed to ensure that project supports key persona jo
 **User Stories Tested:**
 - "As a registered dietitian, I want to view all subscribed clients in a structured dashboard with risk flags"
   - **Tests:** `tests/professional/professional.test.js` - Client listing and management
-  - **Coverage:** 20+ tests for professional dashboard functionality
+  - **Coverage:** Tests for professional list clients 
 - "As a registered dietitian, I want to view weekly and monthly nutrient trends for each client"
   - **Tests:** `tests/professional/professional.test.js` - Client summary and dashboard access
-  - **Coverage:** Tests for accessing client nutrition data with proper authorization
+  - **Coverage:** Tests for accessing client nutrition data
 - "As a registered dietitian, I want to send structured and trackable feedback"
-  - **Tests:** `tests/professional/professional.test.js`, `tests/client/client.test.js` - Messaging system
-  - **Coverage:** 15+ tests for professional-client communication
+  - **Tests:** `tests/professional/professional.test.js`, `tests/client/client.test.js` - Messaging system (both ends tested)
+  - **Coverage:** Tests for professional-client communication 
 - "As a registered dietitian, I want to set nutritional targets for clients"
   - **Tests:** `tests/professional/professional.test.js` - Professional goal setting
-  - **Coverage:** Tests for creating and managing client goals
+  - **Coverage:** Tests for creating client goals
 - "As a registered dietitian, I want to search and assign recipes"
   - **Tests:** `tests/professional/professional.test.js` - Recipe sharing functionality
   - **Coverage:** Tests for sharing recipes with clients
@@ -47,86 +47,77 @@ The testing strategy was designed to ensure that project supports key persona jo
 **User Stories Tested:**
 - "As a student, I want to easily and quickly record my dietary intake"
   - **Tests:** `tests/diary/diary.test.js` - Quick meal logging
-  - **Coverage:** 50+ tests ensuring fast diary entry creation
+  - **Coverage:** Tests for diary creation and management
 - "As a student, I want to view a daily nutritional overview"
-  - **Tests:** `tests/diary/diary.test.js` - Daily summary endpoint
-  - **Coverage:** Tests for daily nutrition calculations
+  - **Tests:** `tests/diary/diary.test.js` - Weekly/monthly summary
+  - **Coverage:** Tests for nutrition summary
 - "As a student, I want to view weekly nutritional trends"
   - **Tests:** `tests/diary/diary.test.js` - Weekly/monthly summary
-  - **Coverage:** 20+ tests for trend analysis over time
+  - **Coverage:** Tests for nutrition summary
 - "As a student, I want to search for recipes based on available ingredients"
   - **Tests:** `tests/recipes/recipes.test.js` - Recipe search and filtering
-  - **Coverage:** 40+ tests for recipe discovery
+  - **Coverage:** Tests for recipe search and filtering by ingredient
 - "As a student, I want to receive brief and encouraging feedback"
-  - **Tests:** `tests/client/client.test.js` - Message retrieval
-  - **Coverage:** Tests for receiving professional feedback
+  - **Tests:** `tests/goals/goals.service.unit.test.js` - Food validation
+  - **Coverage:** Tests ensuring goal creation and evaluation
 ### Lucy (A&E Nurse & Parent)
 **User Stories Tested:**
-- "As a parent, I can use a pre-written recipe, so that I don't have to waste time searching"
-  - **Tests:** `tests/recipes/recipes.test.js` - Recipe listing and access
-  - **Coverage:** Tests for quick recipe retrieval
 - "As a parent, I can meal prep for the week"
   - **Tests:** `tests/meal-plans/` - Meal planning functionality
-  - **Coverage:** 15+ tests for creating and managing meal plans
+  - **Coverage:** Tests for creating and managing meal plans
 - "As a parent, I can incorporate more whole foods into meals"
-  - **Tests:** `tests/recipes/recipes.validator.unit.test.js` - Recipe filtering
-  - **Coverage:** Validation tests for recipe categories and ingredients
+  - **Tests:** `tests/recipes/` - Recipe filtering
+  - **Coverage:** Tests for recipe search by ingredients
 ### Margaret (Retired Teacher)
 **User Stories Tested:**
 - "As a subscriber, I want to record what I eat each day"
   - **Tests:** `tests/diary/diary.test.js` - Meal tracking
-  - **Coverage:** Comprehensive diary entry creation and management
+  - **Coverage:** Tests for diary entry creation and management
 - "As a subscriber, I want to see a summary of my daily nutritional intake"
   - **Tests:** `tests/diary/diary.test.js` - Nutrition summary
-  - **Coverage:** Tests for clear, simple nutritional overviews
+  - **Coverage:** Tests for nutritional overviews
 - "As a subscriber, I want to receive clear feedback based on my dietary data"
-  - **Tests:** `tests/client/client.test.js` - Professional feedback system
-  - **Coverage:** Tests for receiving and viewing messages
-- "As a subscriber, I want a simple and accessible interface"
-  - **Tests:** `tests/diary/diary.validator.unit.test.js` - Input validation
-  - **Coverage:** 30+ tests ensuring clear error messages and validation
+  - **Tests:** `tests/goals/goals.service.unit.test.js` - Food validation
+  - **Coverage:** Tests ensuring goal creation and evaluation
 ### Olivia (Working Professional)
 **User Stories Tested:**
 - "As a working professional, I want to use easy recipes"
   - **Tests:** `tests/recipes/recipes.test.js` - Recipe access
-  - **Coverage:** Tests for recipe search and filtering by complexity
+  - **Coverage:** Tests for recipe search and filtering 
 - "As a health-conscious individual, I want to track how many calories I consume"
   - **Tests:** `tests/diary/diary.service.unit.test.js` - Calorie calculation
-  - **Coverage:** Tests for accurate nutrient tracking
+  - **Coverage:** Tests for nutrient tracking (calorie included too)
 - "As a working professional, I want to plan my meals in advance"
   - **Tests:** `tests/meal-plans/` - Meal planning
-  - **Coverage:** Tests for advance meal scheduling
+  - **Coverage:** Tests for meal scheduling
 ### Daniel (University Student - Weight Loss)
 **User Stories Tested:**
-- "As a weight-loss beginner, I want to log meals quickly"
-  - **Tests:** `tests/diary/diary.test.js` - Fast meal logging
-  - **Coverage:** Tests ensuring quick entry creation (under 30 seconds)
 - "As a user trying to lose weight, I want to see my weekly calorie balance clearly visualised"
   - **Tests:** `tests/diary/diary.test.js` - Weekly trends
   - **Coverage:** Tests for weekly calorie summaries
 - "As a user who struggles with motivation, I want to receive positive reinforcement"
   - **Tests:** `tests/goals/goals.test.js` - Goal tracking and check-ins
-  - **Coverage:** 30+ tests for goal progress monitoring
+  - **Coverage:** Tests for goal evaluation
 - "As a budget-conscious user, I want affordable meal suggestions"
   - **Tests:** `tests/recipes/recipes.test.js` - Recipe filtering
   - **Coverage:** Tests for recipe search functionality
 - "As a user who does not go to the gym, I want the system to prioritise dietary habits"
-  - **Tests:** `tests/diary/diary.test.js`, `tests/goals/goals.test.js` - Diet-focused tracking
-  - **Coverage:** Comprehensive nutrition tracking without exercise requirements
+  - **Tests:** `tests/goals/goals.service.unit.test.js` - Food validation
+  - **Coverage:** Tests ensuring goal creation and evaluation
 ### Amir (Type 2 Diabetes Patient)
 **User Stories Tested:**
 - "As a clinical user, I want to clearly understand which foods are suitable for my condition"
-  - **Tests:** `tests/diary/diary.validator.unit.test.js` - Food validation
-  - **Coverage:** Tests ensuring accurate nutritional data
+  - **Tests:** `tests/goals/goals.service.unit.test.js` - Food validation
+  - **Coverage:** Tests ensuring goal creation and evaluation
 - "As a user, I can track my meals easily"
   - **Tests:** `tests/diary/diary.test.js` - Simple meal logging
   - **Coverage:** Tests for straightforward diary entry creation
 - "As a user, I can see whether I am within recommended limits"
   - **Tests:** `tests/goals/goals.test.js` - Goal compliance checking
-  - **Coverage:** Tests for comparing intake against targets
+  - **Coverage:** Tests for current day's goal evaluation
 - "As a user, I can check with a healthcare provider to access my dietary data"
   - **Tests:** `tests/professional/professional.test.js` - Professional access to client data
-  - **Coverage:** Authorization tests ensuring proper data sharing
+  - **Coverage:** Authorization tests ensuring confidential and private data sharing 
 ### Security & Privacy (All Personas)
 **Cross-Cutting User Needs:**
 - Secure data protection
@@ -153,10 +144,8 @@ The testing strategy was designed to ensure that project supports key persona jo
 The testing strategy ensures that:
 1. **Leslie's efficiency needs** are satisfied through tested professional dashboard and client management features
 2. **Daniel's recipe suggestion needs** are met through tested recipe suggestion function  
-3. **Lucy and Olivia's time constraints** are addressed through tested meal planning and recipe access
-4. **Margaret's accessibility needs** are supported through validated clear error messages and simple interfaces
-5. **Amir's safety needs** are guaranteed through tested goal compliance and professional oversight
-6. **All users' security needs** are protected through comprehensive authorization testing (25 tests) preventing data breaches
+3. **Amir's safety needs** are guaranteed through tested goal compliance and professional oversight
+4. **All users' security needs** are protected through comprehensive authorization testing (25 tests) preventing data breaches
 
 ## Automated Testing Tools and Commands
 

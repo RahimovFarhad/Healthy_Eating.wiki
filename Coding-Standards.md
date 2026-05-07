@@ -11,6 +11,11 @@ The ESLint custom rules was set up to flag most of the issues as **warnings** (`
 
 During the ESLint setup, the automatic linting fix was enabled. This meant when linting was ran in the terminal, the warnings would automatically be fixed so the team could focus on feature development.
 
+### Installation Process
+
+1. Go to your terminal and type the following command: `npm install lint`
+2. Once all the modules and dependencies are installed, the following command can be used to run ESLint: `npm run lint`
+
 ## Code Style and Formatting
 
 ### Indentation

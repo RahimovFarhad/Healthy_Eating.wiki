@@ -19,16 +19,12 @@
 * [Backend](https://documenter.getpostman.com/view/38068375/2sBXigMDuA#8030aa17-acbe-48bb-a7a8-dc92a1cd3c01)
 
 ## Testing ##
-* [Testing Documentation](Testing)
-  * [Testing Scope](Testing#testing-scope)
-  * [Testing Strategy Linked to User Stories](Testing#testing-strategy-linked-to-user-stories)
-  * [Automated Testing Tools and Commands](Testing#automated-testing-tools-and-commands)
-  * [Diary Testing](Testing#diary-testing)
-  * [Testing Evidence and Manual Checks](Testing#testing-evidence-and-manual-checks)
-  * [Security Testing](Testing#security-testing)
+
 ### Frontend 
 * UI/UX Testing
+
 ### Backend ###
+* [Overview of backend testing](Testing)
 * [Unit Testing](Unit-Testing)
   * [Purpose of Unit Testing](Unit-Testing#purpose-of-unit-testing)
   * [Unit Test Areas](Unit-Testing#unit-test-areas)

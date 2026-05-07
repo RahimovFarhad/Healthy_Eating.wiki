@@ -20,11 +20,11 @@
 
 ## Testing ##
 * [Testing Documentation](Testing)
-  * [Security Testing](Testing#security-testing)
   * [Testing Scope](Testing#testing-scope)
   * [Automated Testing Tools and Commands](Testing#automated-testing-tools-and-commands)
   * [Diary Testing](Testing#diary-testing)
   * [Testing Evidence and Manual Checks](Testing#testing-evidence-and-manual-checks)
+  * [Security Testing](Testing#security-testing)
 ### Frontend 
 * UI/UX Testing
 ### Backend ###

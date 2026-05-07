@@ -32,7 +32,7 @@
 * Time: 11:15-11:58am
 * Where: Bragg 2.07
 * Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
-* Minute-taker: Alexander N.
+* Minute-taker: Dingchen M.
 
 ### Agenda Summary
 * Review personas and user stories
@@ -160,7 +160,7 @@
 * Backend continue developing the modules
 * Frontend continue working on developing features
 
-## Meeting 6 (Retrospective Meeting)
+## Meeting 6 (Retrospective Meeting 1)
 * Date: 23rd March, 2026
 * Time: 14:00-14:49
 * Where: Bragg 2.07
@@ -185,27 +185,46 @@
 ### Next improvement actions
 * Linter - checking code standards
 * Unit tests for more backend modules
+  * Mimi assist Dingchen with testing
 * Continue working on documentation 
 * Continue on refining pages in frontend
-* Continue implementing the other backend features 
+* Continue implementing the other backend features
+* Start sprint 3 over Easter break
+  * Modularise certain backend features
+  * Continue connecting frontend with the remaining backend routing logic
+  * Unit and integration testing (from restrospective notes)
 
-## Meeting 7 (TODO)
+## Easter break (virtual checkpoints and progress)
+* Regular checkpoints made weekly as milestones in frontend and backend development
+* Work on the improvement actions outlined in meeting retrospective
+* Frontend and backend had developments over Easter
+* Linter was set up to automatically fix issues (see [Coding Standards](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Coding-Standards) page)
+
+## Meeting 7
 * Date: 28th April, 2026
-* Time: 12:00-12:53
+* Time: 12:13-12:49
 * Where: Bragg 2.07
 * Meeting Attendees: Mimi W., Alexander N., Dingchen M.
 * Minute-taker: Alexander N.
 
 ### Agenda Summary
 * Catch up in-person after Easter break about frontend and backend progress
+* Frontend changes in both UI and features
 
 ### Discussion Points
 * Frontend page shown in discussion
+  * Refined user dashboard, food diary, nutrition and messages section (primary features)
+  * Minimal professionals page
+  * New frontend recipes page (secondary feature)
 * Attendees tested out the website and provided feedback
+  * Provided feedback back as users (using some of the personas and their user stories)
 
 ### Follow-up Actions
+* Continue developing new unit tests for the backend modules
+* Use feedback to refine the website to further align with the user stories
+* Considerations of the user stories and WCAG principles (flagged the critical Level A ones)
 
-## Meeting 8 (TODO)
+## Meeting 8 (Meeting + In-person User simulation)
 * Date: 30th April, 2026
 * Time: 13:00-13:53
 * Where: Bragg 2.07
@@ -216,12 +235,40 @@
 * Backend development on new features
 * Testing and refinement
 * Documentation
+* User simulation (using personas and user stories)
+
+### User Simulation (summary of everyone's points)
+* Consistent colour palette overall 
+* Labels and instructions are clear (Level A 3.3.2)
+* Links have purpose (Level A 2.4.4)
+* Most information and relationships are labelled (Level A 1.3.1)
+* Homepage:
+  * Clear signposting for users and professionals
+  * Homepage is simplistic and not cluttered with information (the slogan was good, but more punchy one was suggested)
+* User dashboard
+  * Each tile gives a clear context and is not cluttered with information (numbers easier to scan through)
+  * The nutritional overview "low on" flag is a useful indicator as a gentle nudge, such as "low on fibre"
+    * Percentage bar coloured with red/amber/green is a nice visual and the alternative with the actual percentage is useful for users with colour blindness (but further refinements can be made to make, consider Level A 1.4.1)
+  * Other gentle nudge about "not yet logged" is not overpowering the screen (aligning, especially with low-motivation persona)
+  * Messaging system with professional is neatly laid out and easy to use
 
 ### Discussion Points
+* Refinements made on recipes
+* New backend features requires wiring to the frontend
+* Other backend modules (client, goals, professional, meal-plans and recipes) are finished, and require tests
+* Separated test workload between Mimi and Dingchen
+* ESLint functionality shown and explained
+* Attendees tested the refined website since last meeting
+  * Provided feedback back as users (using some of the personas and their user stories) - see UI/UX testing for more details
+  * Check for other WCAG criterion during refinements
 
 ### Follow-up Actions
+* Wire new backend features to related frontend
+* Develop the unit and integration tests
+* Use feedback to refine the website to further align with the user stories
+* Refine ESLint to align with Kotlin standards (as outlined in specification)
 
-## Meeting 9 (TODO)
+## Meeting 9
 * Date: 4th May, 2026
 * Time: 14:10-15:50
 * Where: Edward Boyle Library
@@ -229,21 +276,45 @@
 * Minute-taker: Mimi W.
 
 ### Agenda Summary
+* Backend tests
+* Frontend and backend features
+* Finalised primary features on user dashboard
+* Refinements on the secondary feature (recipes)
+* ESLint
 
 ### Discussion Points
+* Attendees tested refined website and provided feedback
+* New changes made to recipes feature
+* Testing members discussed about the tests
 
 ### Follow-up Actions
+* Further refinements on frontend and backend 
+* Continue working on unit and integration tests
+* Final modifications to ESLint to be added
+* Aim for these to be done before next meeting
 
-## Meeting 10 (TODO)
+## Meeting 10 (Meeting + Retrospective Meeting 2)
 * Date: 6th May, 2026
-* Time: 
+* Time: 11:00-13:34, 14:33-16:21
 * Where: Bragg 2.07
 * Meeting Attendees: Mimi W., Farhad R., Alexander N., Dingchen M.
 * Minute-taker: Farhad R.
+* Note-taker (for retrospective): Dingchen M.
 
 ### Agenda Summary
-* Finalising any loose-ends
+* Finalising any loose-ends (frontend and backend)
+* Retrospective
+* Used the day to make any last refinements to the website
+* Brief user simulation to check website (fixes were made since last user simulation and flagged some minor points that could easily be fixed)
 
-### Discussion Points
+### What Went Well (retrospective)
+* Frontend and backend code are now fully functioning
+* All modules from backend are appropriately wired to their frontend counterpart
+* Frontend checks off most of the WCAG criterions
 
-### Follow-up Actions
+### What Didn't (retrospective)
+* Minor changes were flagged in the website (flagged the a few (mainly AA) WCAG criterion that the website could risk failing and were fixable)
+* Some unit tests required some changes as they did not test correct status codes
+
+### Next improvement actions (retrospective)
+* Finalise last-minute refinements on frontend, backend and testing

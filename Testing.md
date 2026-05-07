@@ -113,30 +113,36 @@ Manual checks focused on whether the main user journeys worked from a user persp
 | Recipe or nutrition-related information can be accessed | The relevant information is returned or displayed correctly. | Checked |
 
 ## Security Testing
-We have 
 
-### 1. Authentication & Authorization (86 tests)
+We have specialized security testing through auth
+
+### 1. Authentication (61 tests)
 - JWT with refresh token rotation (1h access, 7d refresh)
 - Database-backed token storage and revocation
-- Role-based access control (default, subscriber, professional)
-- Comprehensive IDOR protection with ownership checks
-- Rate limiting (10 req/min on auth, 100 req/min global)
+- Email verification with 6-digit codes (10min expiry, 5 attempts max)
+- Secure cookies (HttpOnly, Secure, SameSite=strict)
 
-### 2. Password Security (10+ tests)
+### 2. Authorization (25 tests)
+- Role-based access control (default, subscriber, professional)
+- IDOR protection with ownership checks
+- Vertical privilege escalation prevention
+- Horizontal privilege escalation prevention
+- Mass assignment protection
+
+### 3. Password Security (10+ tests)
 - bcrypt hashing (12 salt rounds)
 - Strong requirements: 8-30 chars, uppercase, lowercase, number, special char
-- Email verification with 6-digit codes (10min expiry, 5 attempts max)
 
-### 3. Input Validation (100+ tests)
+### 4. Input Validation (100+ tests)
 - All endpoints validated
 - SQL injection prevention via Prisma ORM
 - Type coercion and sanitization
 
-### 4. Session Management (20+ tests)
-- Secure cookies (HttpOnly, Secure, SameSite=strict)
-- Token rotation on refresh
-- Token revocation on logout
+### 5. Rate Limiting (5+ tests)
+- Auth endpoints: 10 requests/minute (brute-force protection)
+- Global endpoints: 100 requests/minute
+- Disabled in test environment
 
-### 5. Security Headers (Helmet)
+### 6. Security Headers (Helmet)
 - X-Content-Type-Options, X-Frame-Options, Referrer-Policy
 - CORS configured for dev and production

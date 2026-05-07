@@ -40,9 +40,9 @@ For more details about specific development components, refer to the following l
 
 Testing was integrated during development, where components would be immediately tested after an implementation or improvement. This approach ensured that any issues were identified and quickly resolved. 
 
-Frontend testing attended to user experience and interface quality. Simulations were conducted where other team members acted as different users, based on prsonas and user stories, to navigate the system and provide feedback for further improvements. Basic accessibility checks were also taken into account to ensure general WCAG guidelines were followed.
+Frontend testing attended to user experience and interface quality. Simulations were conducted where other team members acted as different users, based on personas and user stories, to navigate the system and provide feedback for further improvements. Basic accessibility checks were also taken into account to ensure general WCAG guidelines were followed.
 
-Backend testing involved both unit and integration testing to ensure modules functioned correctly. Unit tests were used to test through the controller and service layers in an isolation, whereas the integration tests verified if all layers, including the database layer worked together correctly as a complete system.
+Backend testing involved both unit and integration testing to ensure modules functioned correctly. Unit tests were used to test through the controller and service layers in an isolation, whereas the integration tests verified if all layers, including the database layer worked together correctly as a complete system. 
 
 For more details about detailed testing, refer to the following links:
 * UI/UX testing

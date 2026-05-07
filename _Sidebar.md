@@ -21,6 +21,7 @@
 ## Testing ##
 * [Testing Documentation](Testing)
   * [Testing Scope](Testing#testing-scope)
+  * [Testing Strategy Linked to User Stories](Testing#testing-strategy-linked-to-user-commands)
   * [Automated Testing Tools and Commands](Testing#automated-testing-tools-and-commands)
   * [Diary Testing](Testing#diary-testing)
   * [Testing Evidence and Manual Checks](Testing#testing-evidence-and-manual-checks)

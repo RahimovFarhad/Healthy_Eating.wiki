@@ -26,6 +26,27 @@ The testing work focused on both successful cases and error cases. This included
 
 The testing strategy was designed to ensure that project supports key persona journies [Personas and User Stories](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Personas-and-User-Stories). Each persona's needs were tested through relevant test suites.
 
+### Test Coverage by Persona
+| Persona | Primary User Stories | Test Files |
+|---|---|---|
+| Leslie (Dietitian) | Client management, feedback, goal setting | `tests/professional/`, `tests/client/` |
+| David (Student) | Quick logging, daily overview, trends | `tests/diary/`, `tests/recipes/` | 
+| Lucy (Parent) | Quick recipes, meal prep | `tests/recipes/`, `tests/meal-plans/` | 
+| Margaret (Retiree) | Simple tracking, clear feedback | `tests/diary/`, `tests/client/` | 
+| Olivia (Professional) | Easy recipes, calorie tracking, meal planning | `tests/recipes/`, `tests/diary/`, `tests/meal-plans/` | 
+| Daniel (Weight Loss) | Meal logging, progress tracking, motivation | `tests/diary/`, `tests/goals/` | 
+| Amir (Diabetes) | Safe food guidance, compliance tracking | `tests/diary/`, `tests/goals/`, `tests/professional/` | 
+| All (Security) | Data privacy, secure authentication | `tests/auth/`, `tests/authorization/` | 
+
+### How Testing Supports User Needs
+The testing strategy ensures that:
+1. **Leslie's efficiency needs** are satisfied through tested professional dashboard and client management features
+2. **Daniel's recipe suggestion needs** are met through tested recipe suggestion function  
+3. **Amir's safety needs** are guaranteed through tested goal compliance and professional oversight
+4. **All users' security needs** are protected through comprehensive authorization testing (25 tests) preventing data breaches
+
+Below is all the user stories tested 
+
 ### Leslie (Registered Dietitian)
 **User Stories Tested:**
 - "As a registered dietitian, I want to view all subscribed clients in a structured dashboard with risk flags"
@@ -128,24 +149,6 @@ The testing strategy was designed to ensure that project supports key persona jo
   - **Tests:** `tests/auth/` - Authentication security
   - **Coverage:** 61 tests for secure login, password requirements, email verification
   - **Personas Supported:** All
-### Test Coverage by Persona
-| Persona | Primary User Stories | Test Files |
-|---|---|---|
-| Leslie (Dietitian) | Client management, feedback, goal setting | `tests/professional/`, `tests/client/` |
-| David (Student) | Quick logging, daily overview, trends | `tests/diary/`, `tests/recipes/` | 
-| Lucy (Parent) | Quick recipes, meal prep | `tests/recipes/`, `tests/meal-plans/` | 
-| Margaret (Retiree) | Simple tracking, clear feedback | `tests/diary/`, `tests/client/` | 
-| Olivia (Professional) | Easy recipes, calorie tracking, meal planning | `tests/recipes/`, `tests/diary/`, `tests/meal-plans/` | 
-| Daniel (Weight Loss) | Meal logging, progress tracking, motivation | `tests/diary/`, `tests/goals/` | 
-| Amir (Diabetes) | Safe food guidance, compliance tracking | `tests/diary/`, `tests/goals/`, `tests/professional/` | 
-| All (Security) | Data privacy, secure authentication | `tests/auth/`, `tests/authorization/` | 
-
-### How Testing Supports User Needs
-The testing strategy ensures that:
-1. **Leslie's efficiency needs** are satisfied through tested professional dashboard and client management features
-2. **Daniel's recipe suggestion needs** are met through tested recipe suggestion function  
-3. **Amir's safety needs** are guaranteed through tested goal compliance and professional oversight
-4. **All users' security needs** are protected through comprehensive authorization testing (25 tests) preventing data breaches
 
 ## Automated Testing Tools and Commands
 

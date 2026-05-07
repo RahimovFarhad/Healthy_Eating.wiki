@@ -110,13 +110,6 @@ As a group, we ensured that any naming conventions used in the code were descrip
 - Comments left in the code should be used to briefly explain the functionality of a certain implementation when it is not clear by just looking at it. 
 - Rather than having lengthy comments for every function, we ensured the naming convention was appropriate. Since every function performs a specific action within the code, the naming was based on that rather than a random one. 
 
-## Git and Testing
-
-- When a new feature is implemented in the production code, they require unit tests.
-- Tests are stored in a dedicated section: `backend/testing/`
-  - In this file, they are broken down further into testing individual modules. For a more detailed breakdown, refer to the dedicated testing section.
-- Our team integrated both types of branches: feature and developer branches. This was not strictly enforced as we peer-reviewed the code on own local branches then push to a specified remote feature branch.
-
 ## Debugging
 
 In Kotlin, `println` is used rather than `console.log`. `console.log` is JS-specific meaning there is no Kotlin equivalent. KLint does flag `println`, but not by default whereas JS lint flags this by default. To prevent debugging comments being left in production code, the rule was enforced via ESLint as a warning.

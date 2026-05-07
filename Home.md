@@ -27,17 +27,27 @@ For more details about each, refer to the following links:
 
 ### Development Workflow
 
-Methodology: Hybrid of agile and waterfall
-
 Development of the system was followed using a sprint-based approach, consisting of three sprint cycles. In each of the sprint cycles, at least one feature was developed or refined. Once a feature was implemented, corresponding tests were written and reviewed by another team member. More details about each sprint cycles are included in the Minutes of Meeting notes.
 
-Frontend and backend development were carried out in parallel, splitting tasks across the team based on responsibilities. Frontend focused on developing the user interface and experience, whereas backend concentrated on server-side logic, database integration and APIs. Testing was integrated during development, where components would be tested after a feature was implemented or refined. Throughout the project, coding standards were followed to ensure consistency and maintainability.
+Frontend and backend development were carried out in parallel, splitting tasks across the team based on responsibilities. Frontend focused on developing the user interface and experience, whereas backend concentrated on server-side logic, database integration and APIs. Throughout the project, coding standards were followed to ensure consistency and maintainability.
 
 For more details about specific development components, refer to the following links:
 * Frontend
 * Backend
-* Testing
 * [Code Standards](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Coding-Standards)
+
+### Testing
+
+Testing was integrated during development, where components would be immediately tested after an implementation or improvement. This approach ensured that any issues were identified and quickly resolved. 
+
+Frontend testing attended to user experience and interface quality. Simulations were conducted where other team members acted as different users, based on prsonas and user stories, to navigate the system and provide feedback for further improvements. Basic accessibility checks were also taken into account to ensure general WCAG guidelines were followed.
+
+Backend testing involved both unit and integration testing to ensure modules functioned correctly. Unit tests were used to test through the controller and service layers in an isolation, whereas the integration tests verified if all layers, including the database layer worked together correctly as a complete system.
+
+For more details about detailed testing, refer to the following links:
+* UI/UX testing
+* [Unit Testing](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Unit-Testing)
+* [Integration Testing](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Integration-Testing)
 
 ### Version Control Workflow
 

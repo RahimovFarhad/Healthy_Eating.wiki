@@ -18,7 +18,7 @@
 
 ## Source Code ##
 
-* Coding Standards
+* [Coding Standards](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Coding Standards)
 * Frontend
 * [Backend - Link to Backend API Documentation](https://documenter.getpostman.com/view/38068375/2sBXigMDuA#8030aa17-acbe-48bb-a7a8-dc92a1cd3c01)
 

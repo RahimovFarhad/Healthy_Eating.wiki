@@ -9,7 +9,7 @@
 
 ## System Design ##
 * UI wireframe
-* Database Schema
+* [Database Schema](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Database-Schema)
 * [Class Diagram](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Class-Wireframe)
 
 ## Source Code ##

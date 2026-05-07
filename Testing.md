@@ -129,11 +129,11 @@ The testing strategy was designed to ensure that project supports key persona jo
   - **Coverage:** Authorization tests ensuring proper data sharing
 ### Security & Privacy (All Personas)
 **Cross-Cutting User Needs:**
-- "As any user, I want my data to be secure and private"
+- Secure data protection
   - **Tests:** `tests/authorization/authorization.test.js` - IDOR protection
   - **Coverage:** 25 tests preventing unauthorized data access
   - **Personas Supported:** All (especially Leslie, Margaret, Amir who handle sensitive health data)
-- "As any user, I want to log in securely"
+- Secure log in
   - **Tests:** `tests/auth/` - Authentication security
   - **Coverage:** 61 tests for secure login, password requirements, email verification
   - **Personas Supported:** All

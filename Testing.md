@@ -139,7 +139,7 @@ The testing strategy was designed to ensure that project supports key persona jo
   - **Personas Supported:** All
 ### Test Coverage by Persona
 | Persona | Primary User Stories | Test Files |
-|---|---|---|---|
+|---|---|---|
 | Leslie (Dietitian) | Client management, feedback, goal setting | `tests/professional/`, `tests/client/` |
 | David (Student) | Quick logging, daily overview, trends | `tests/diary/`, `tests/recipes/` | 
 | Lucy (Parent) | Quick recipes, meal prep | `tests/recipes/`, `tests/meal-plans/` | 

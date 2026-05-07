@@ -112,6 +112,9 @@ Manual checks focused on whether the main user journeys worked from a user persp
 | Unauthorised access is blocked | Protected routes cannot be used without valid authentication. | Checked |
 | Recipe or nutrition-related information can be accessed | The relevant information is returned or displayed correctly. | Checked |
 
+### Security Testing
+h
+
 ### Further improvements
 
 If more time was available, the testing process could be improved by adding continuous integration through GitHub Actions, increasing test coverage measurement, and adding more end-to-end tests for complete user journeys.

@@ -12,9 +12,12 @@
   * [Persona 6](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-6)
   * [Persona 7](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-7)
   * [Persona 8](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-8)
-* Database Schema
-* Wireframe Schema
 * [Minutes of Meeting and Retrospective](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Minutes-of-Meeting-and-Retrospective)
+
+## System Design ##
+* UI wireframe
+* Database Schema
+* [Class Diagram](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Class-Wireframe)
 
 ## Source Code ##
 

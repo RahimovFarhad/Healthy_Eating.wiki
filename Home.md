@@ -43,7 +43,7 @@ Testing was integrated during development, where components would be immediately
 
 Frontend testing attended to user experience and interface quality. Simulations were conducted where other team members acted as different users, based on personas and user stories, to navigate the system and provide feedback for further improvements. Basic accessibility checks were also taken into account to ensure general WCAG guidelines were followed.
 
-Backend testing involved both unit and integration testing to ensure modules functioned correctly. Unit tests were used to test through the controller and service layers in an isolation, whereas the integration tests verified if all layers, including the database layer worked together correctly as a complete system. 
+Backend testing involved both unit and integration testing to ensure modules functioned correctly. Unit tests were used to test through the controller and service layers in an isolation, whereas the integration tests verified if all layers, including the database layer worked together correctly as a complete system. Similar to frontend, the unit and integration tests were designed with the user stories and acceptance criteria's in mind (see [here](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Testing#testing-strategy-linked-to-user-stories) for more details).
 
 For more details about detailed testing, refer to the following links:
 * UI/UX testing

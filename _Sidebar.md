@@ -1,8 +1,8 @@
-## Sidebar Navigation ## 
+## Documentation ## 
 
 * [Home](https://github.com/RahimovFarhad/Healthy_Eating/wiki)
 
-## Planning ##
+## Design and Planning Documents ##
 * Personas and User Stories
   * [Persona 1](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-1)
   * [Persona 2](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Persona-2)

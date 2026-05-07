@@ -27,7 +27,7 @@ For more details about each, refer to the following links:
 
 ### Development Workflow
 
-Development of the system was followed using a sprint-based approach, consisting of three sprint cycles. In each of the sprint cycles, at least one feature was developed or refined. Once a feature was implemented, corresponding tests were written and reviewed by another team member. More details about each sprint cycles are included in the Minutes of Meeting notes.
+Development of the system was followed using a sprint-based approach, consisting of three sprint cycles. In each of the sprint cycles, at least one feature was developed or refined.
 
 Frontend and backend development were carried out in parallel, splitting tasks across the team based on responsibilities. Frontend focused on developing the user interface and experience, whereas backend concentrated on server-side logic, database integration and APIs. Throughout the project, coding standards were followed to ensure consistency and maintainability.
 

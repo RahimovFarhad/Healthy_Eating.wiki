@@ -89,7 +89,9 @@ This one exception was made when checking for linting. As this does not affect c
 
 ## Naming Conventions
 
-- Variables and functions used **camelCase**.
+Most naming conventions were _not strictly enforced_, but we tried to follow the rules where possible. These exceptions were mainly seen when retrieving data.
+
+- Most variables and functions used **camelCase**. 
   - Example: `validateListDisplay`
 - Constants used **all uppercase**. Constants are seen mainly in the _test files_.
   - Example: `TEST_USERID`

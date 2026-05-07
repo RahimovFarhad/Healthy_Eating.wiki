@@ -2,7 +2,7 @@
 
 This page outlines the coding standards for GoodFood website. Our team has collectively agreed on these standards to keep the codebase consistent and maintainable.
 
-Although the original project specification outlined Kotlin, our group collectively agreed to use Node.js after a discussion with our product owner. To maintain consistency with the specification, we adapted our coding conventions to align with Kotlin's standard where possible. In the following sections below, they outline the implementations of the set standards. However, some exceptions were made due to the syntax differences between Kotlin and JavaScript (JS). These exceptions are highlighted in their respective section.
+Although the original project specification outlined Kotlin, we chose to use Node.js instead after a discussion with our product owner. To maintain consistency with the specification, we adapted our coding conventions to align with Kotlin's standard where possible. In the following sections below, they outline the implementations of the set standards. However, some exceptions were made due to the syntax differences between Kotlin and JavaScript (JS). These exceptions are highlighted in their respective section.
 
 ## Tools
 [ESLint](https://eslint.org/) was integrated into our workflow. ESLint was chosen as it was easily implementable into most text editors and can be run in our CI/CD pipeline, since some of the members were using various text editors. 

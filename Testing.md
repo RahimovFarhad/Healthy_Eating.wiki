@@ -45,7 +45,7 @@ The testing strategy ensures that:
 3. **Amir's safety needs** are guaranteed through tested goal compliance and professional oversight
 4. **All users' security needs** are protected through comprehensive authorization testing (25 tests) preventing data breaches
 
-Below is all the user stories tested 
+**Below is all the user stories tested:**
 
 ### Leslie (Registered Dietitian)
 **User Stories Tested:**

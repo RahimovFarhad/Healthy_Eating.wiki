@@ -1,1 +1,0 @@
-## [Back to Personas and User Stories Page](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Personas-and-User-Stories)

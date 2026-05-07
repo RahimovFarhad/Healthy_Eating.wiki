@@ -12,7 +12,7 @@ The personalised user dashboard is centred around two main themes: health overvi
 * Backend: Node.js (Javascript)
 * Database: PostgreSQL
 * Tests: Jest, Supertest
-* Linter: ESLint (see [coding standards](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Coding-Standards))
+* Linter: ESLint (see [coding standards](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Coding-Standards#tools))
 
 ## Project Management
 

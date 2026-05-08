@@ -91,8 +91,8 @@
 * Discuss about sprint 1 and set goals for next sprint (sprint 2)
 * Discussion about wireframe structure (e.g., homepage, various dashboards for default user, client and professional)
 * Defined testing frameworks
-  * Unit testing -> Jest (LINK TO UNIT TESTING SECTION)
-  * Integration testing -> Supertest (LINK TO INTEGRATION TESTING SECTION)
+  * Unit testing -> Jest
+  * Integration testing -> Supertest
 * Discussed about documentation
   * 1 master document containing all development parts
 * Discussion about connecting the bridge between frontend and backend

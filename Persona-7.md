@@ -1,4 +1,4 @@
-# Persona 7: Amir
+# Persona 7: Amir (Diabetes Patient)
 
 ## Context & Role
 Amir was recently diagnosed with Type 2 Diabetes and has been advised by his GP to closely monitor his diet, particularly his sugar intake. He has limited nutritional knowledge and finds medical advice difficult to translate into everyday food choices.

@@ -1,4 +1,4 @@
-## Persona 2: David
+## Persona 2: David (Student)
 
 ### Context & Role
 

@@ -8,7 +8,6 @@
 * [Minutes of Meeting and Retrospective](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Minutes-of-Meeting-and-Retrospective)
 
 ## System Design ##
-* UI wireframe
 * [Database Schema](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Database-Schema)
 * [Class Diagram](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Class-Wireframe)
 * [Backend Timeline Changes](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Backend-Design-Changes-Timeline)
@@ -17,10 +16,10 @@
 
 * [Coding Standards](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Coding-Standards)
 
-## Testing ##
+## Frontend 
+* [Frontend documentation](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Frontend-Documentation)
 
-### Frontend 
-* UI/UX Testing
+## Testing ##
 
 ### Backend ###
 * [Overview of backend testing](Testing)

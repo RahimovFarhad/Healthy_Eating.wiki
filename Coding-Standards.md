@@ -13,8 +13,15 @@ During the ESLint setup, the automatic linting fix was enabled. This meant when 
 
 ### Installation Process
 
-1. Go to your terminal and type the following command: `npm install lint`
-2. Once all the modules and dependencies are installed, the following command can be used to run ESLint: `npm run lint`
+1. Open your terminal and run the following command: 
+
+`npm install`
+
+This will install all required modules and dependencies, including ESLint.
+
+2. Once all the modules and dependencies have been installed, run the following command to start ESLint: 
+
+`npm run lint`
 
 ## Code Style and Formatting
 

@@ -477,3 +477,6 @@ RecipesController --> RecipesValidator
 RecipesRoutes --> RecipesController
 RecipesService --> RecipesRepository
 ```
+
+### Notes about class diagram
+* Note: The original PlantUML package name "meal-plans" is represented as "meal_plans" in Mermaid diagrams for compatibility. This is because mermaid namespaces do not support hyphens.

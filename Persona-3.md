@@ -1,4 +1,4 @@
-# Persona 3: Lucy
+# Persona 3: Lucy (Parent)
 
 ## Context & Role
 Lucy works as an A&E (Accident & Emergency) nurse, a highly demanding job with unpredictable shifts and frequent overtime. She has a 4-year-old child and wants to improve her family’s eating habits by providing healthier meals throughout the week.

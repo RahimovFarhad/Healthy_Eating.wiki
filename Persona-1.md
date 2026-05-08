@@ -1,4 +1,4 @@
-# Persona 1: Leslie
+# Persona 1: Leslie (Dietitian)
 
 ## Context & Role
 

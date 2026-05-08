@@ -2,420 +2,478 @@
 
 ```mermaid
 classDiagram
-  namespace auth {
-    class AuthController:::controller {
-      +login()
-      +register()
-      +verifyRegistration()
-      +resendVerificationCode()
-      +refreshToken()
-      +logoutController()
-    }
-    class AuthService:::service {
-      +authenticateUser()
-      +registerUser()
-      +verifyRegistrationCode()
-      +resendRegistrationCode()
-      +generateRefreshToken()
-      +refreshAccessToken()
-    }
-    class AuthRoutes:::routes {
-      +POST /login
-      +POST /register
-      +POST /register/verify
-      +POST /register/resend
-      +GET /refresh
-      +POST /logout
-    }
-  }
 
-  namespace diary {
-    class DiaryController:::controller {
-      +createEntry()
-      +getSummary()
-      +listDiaryEntries()
-      +getDiaryEntryById()
-      +createDiaryEntryItem()
-      +updateDiaryEntryItem()
-      +deleteEntry()
-      +deleteEntryItem()
-      +getDashboard()
-      +createEntryWithRecipe()
-      +createRecipeAsDiaryEntryItem()
-    }
-    class DiaryService:::service {
-      +createDiaryEntry()
-      +getNutritionSummary()
-      +getWeeklyCaloryTrend()
-      +listDiaryEntries()
-      +getDiaryEntryById()
-      +createDiaryEntryItem()
-      +createCustomFoodAndGetPortionId()
-      +createFoodItem()
-      +createFoodPortion()
-      +triggerGoalEvaluation()
-      +updateDiaryEntryItem()
-      +deleteExistingDiaryEntry()
-      +deleteExistingDiaryEntryItem()
-      +getDashboardDataForSubscriber()
-      +createRecipeAsDiaryEntryItemService()
-      +getRecommendedRecipes()
-      +toNumber()
-      +getSummaryRange()
-    }
-    class DiaryRepository:::repository {
-      +insertDiaryEntry()
-      +fetchSummaryData()
-      +listDiaryEntries()
-      +findDiaryEntryById()
-      +checkDiaryEntryOwnership()
-      +checkDiaryEntryItemOwnership()
-      +createDiaryEntryItem()
-      +updateDiaryEntryItem()
-      +deleteDiaryEntry()
-      +deleteDiaryEntryItem()
-      +getDaysLogged()
-      +insertFoodItem()
-      +insertFoodPortion()
-      +fetchWeeklyCalorieTrend()
-      +checkExistingFoodItemByExternalId()
-      +findRecipePortionForDiary()
-    }
-    class DiaryValidator:::validator {
-      +getDiaryErrorStatus()
-      +normalizePositiveInteger()
-      +normalizePositiveNumber()
-      +validateCreateDiaryEntryInput()
-      +validateSummaryInput()
-      +validateListDisplay()
-      +validateEntryDetails()
-      +validateNewEntryDetails()
-      +validateUpdatedEntryItem()
-      +validateDeletedDiaryEntryItem()
-      +validateCreateFoodItemInput()
-      +validateCreateFoodPortionInput()
-      +validateUserIdForDashboard()
-      +validateCreateRecipeAsDiaryEntryItemInput()
-    }
-    class DiaryRoutes:::routes {
-      +POST /entries
-      +GET /summary
-      +GET /entries
-      +GET /entries/:id
-      +DELETE /entries/:id
-      +POST /entries/:id/items
-      +PATCH /entry-items/:itemId
-      +DELETE /entry-items/:itemId
-      +GET /dashboard
-      +POST /entries/recipe/:recipeId
-      +POST /entries/:id/recipe/:recipeId
-    }
-  }
+namespace auth {
 
-  namespace goals {
-    class GoalsController:::controller {
-      +getGoals()
-      +updateGoal()
-      +deleteGoal()
-      +createGoal()
-      +listNutrients()
-      +toggleGoalDone()
-      +getGoalErrorStatus()
-    }
-    class GoalsService:::service {
-      +getGoalsService()
-      +updateUserGoal()
-      +archiveUserGoal()
-      +createUserGoal()
-      +createGoalForSubscriber()
-      +ensureDefaultGoalsForUser()
-      +toggleGoalDoneForToday()
-      +listNutrientsService()
-      +evaluateGoalsForToday()
-      +toDateOnly()
-    }
-    class GoalsRepository:::repository {
-      +fetchGoals()
-      +findNutrientById()
-      +listNutrients()
-      +findGoalByIdForSubscriber()
-      +archiveGoal()
-      +updateGoal()
-      +insertGoal()
-      +archiveGoalsForNutrient()
-      +findGuidelinesByDemographic()
-      +createManyGoals()
-      +findGoalCheckInByDate()
-      +createGoalCheckIn()
-      +updateGoalCheckIn()
-      +upsertGoalCheckIn()
-      +toDateOnly()
-    }
-    class GoalsValidator:::validator {
-      +getGoalErrorStatus()
-      +normalizePositiveInteger()
-      +normalizeNonNegativeNumber()
-      +normalizeDateOnly()
-      +normalizeSubscriberId()
-      +normalizeGoalId()
-      +normalizeBooleanQuery()
-      +normalizeGoalIncludeQuery()
-      +validateUpdateGoalInput()
-      +validateCreateGoalInput()
-    }
-    class GoalsRoutes:::routes {
-      +GET /nutrients
-      +GET /
-      +PATCH /
-      +POST /
-      +DELETE /:goalId
-      +PATCH /:goalId/toggle-done
-    }
-  }
+class AuthController {
+  +login()
+  +register()
+  +verifyRegistration()
+  +resendVerificationCode()
+  +refreshToken()
+  +logoutController()
+}
 
-  namespace meal-plans {
-    class MealPlansController:::controller {
-      +createMealPlan()
-      +listMealPlans()
-      +getMealPlanById()
-      +addPlanItem()
-      +deleteMealPlan()
-    }
-    class MealPlansService:::service {
-      +createMealPlanService()
-      +listMealPlansService()
-      +getMealPlanByIdService()
-      +addPlanItemService()
-      +deleteMealPlanService()
-    }
-    class MealPlansRepository:::repository {
-      +createMealPlan()
-      +listMealPlans()
-      +getMealPlanById()
-      +deleteMealPlan()
-      +addPlanItem()
-    }
-    class MealPlansValidator:::validator {
-      +validateCreateMealPlanInput()
-      +validateListMealPlansInput()
-      +validateGetMealPlanByIdInput()
-      +validateDate()
-      +validatePlanItem()
-    }
-    class MealPlansRoutes:::routes {
-      +POST /
-      +GET /
-      +GET /:planId
-      +DELETE /:planId
-      +POST /:planId/addItem
-    }
-  }
+class AuthService {
+  +authenticateUser()
+  +registerUser()
+  +verifyRegistrationCode()
+  +resendRegistrationCode()
+  +generateRefreshToken()
+  +refreshAccessToken()
+  +revokeRefreshToken()
+  +normalizeEmail()
+  +normalizeUsername()
+}
 
-  namespace professional {
-    class ProfessionalController:::controller {
-      +setAsProfessional()
-      +inviteClient()
-      +listClients()
-      +removeClient()
-      +getClientSummary()
-      +getClientDashboard()
-      +sendMessage()
-      +listMessages()
-      +setGoal()
-      +listGoals()
-      +listInvitations()
-      +shareRecipe()
-      +listSharedRecipes()
-    }
-    class ProfessionalService:::service {
-      +setUserAsProfessional()
-      +inviteClientToProfessional()
-      +getProfessionalClients()
-      +removeProfessionalClient()
-      +getClientSummaryForProfessional()
-      +getClientDashboardForProfessional()
-      +sendMessageToClient()
-      +getMessagesWithClient()
-      +setGoalForClient()
-      +getClientGoalsForProfessional()
-      +shareRecipeWithClient()
-    }
-    class ProfessionalRepository:::repository {
-      +updateRoleToProfessional()
-      +findProfessionalClientLink()
-      +createProfessionalClientLink()
-      +listProfessionalClients()
-      +deleteProfessionalClientLink()
-      +insertMessage()
-      +listMessages()
-      +createSharedRecipe()
-      +listSharedRecipes()
-    }
-    class ProfessionalValidator:::validator {
-      +getProfessionalErrorStatus()
-      +normalizePositiveInteger()
-      +validateProfessionalId()
-      +validateClientId()
-      +validateInviteClientInput()
-      +validateRelationshipInput()
-      +validateListClientsInput()
-      +validateSummaryInput()
-      +validateMessageInput()
-      +validateSetGoalInput()
-      +validateRecipeId()
-    }
-    class ProfessionalRoutes:::routes {
-      +PATCH /setAsProfessional
-      +POST /client-invitations
-      +GET /client-invitations
-      +GET /clients
-      +DELETE /clients/:clientId
-      +GET /clients/:clientId/summary
-      +GET /clients/:clientId/dashboard
-      +POST /clients/:clientId/messages
-      +GET /clients/:clientId/messages
-      +POST /clients/:clientId/shared-recipes
-      +GET /clients/:clientId/shared-recipes
-      +POST /clients/:clientId/goals
-      +GET /clients/:clientId/goals 
-    }
-  }
+class AuthRoutes {
+  +POST /login -> login()
+  +POST /register -> register()
+  +POST /register/verify -> verifyRegistration()
+  +POST /register/resend -> resendVerificationCode()
+  +GET /refresh -> refreshToken()
+  +POST /logout -> logoutController()
+}
 
-  namespace client {
-    class ClientController:::controller {
-      +acceptInvitation()
-      +rejectInvitation()
-      +listProfessionals()
-      +removeProfessional()
-      +sendMessage()
-      +listMessages()
-      +listInvitations()
-      +listSharedRecipes()
-    }
-    class ClientService:::service {
-      +acceptInvitationService()
-      +rejectInvitationService()
-      +listProfessionalsService()
-      +removeProfessionalService()
-      +sendMessageToProfessional()
-      +listMessagesService()
-      +ensureProfessionalClientRelation()
-      +listSharedRecipesService()
-    }
-    class ClientRepository:::repository {
-      +findProfessionalClientLink()
-      +acceptProfessionalInvitation()
-      +rejectProfessionalInvitation()
-      +listClientProfessionals()
-      +disableProfessionalClientLink()
-      +insertMessage()
-      +listMessages()
-      +listSharedRecipes()
-    }
-    class ClientValidator:::validator {
-      +getClientErrorStatus()
-      +normalizePositiveInteger()
-      +validateClientId()
-      +validateProfessionalId()
-      +validateClientProfessionalInput()
-      +validateMessageInput()
-    }
-    class ClientRoutes:::routes {
-      +POST /client-invitations/:id/accept
-      +POST /client-invitations/:id/reject
-      +GET /client-invitations
-      +GET /professionals
-      +DELETE /professionals/:professionalId
-      +POST /professionals/:id/messages
-    }
-  }
+}
 
-  namespace recipes {
-    class RecipesController:::controller {
-      +listRecipes()
-      +getRecipeById()
-      +submitRecipeReview()
-      +toggleRecipeFavorite()
-      +toggleRecipeUsage()
-      +getFavoriteRecipes()
-      +getUsedRecipes()
-    }
-    class RecipesService:::service {
-      +listRecipesService()
-      +getRecipeByIdService()
-      +submitRecipeReviewService()
-      +toggleRecipeFavoriteService()
-      +toggleRecipeUsageService()
-      +getFavoriteRecipesService()
-      +getUsedRecipesService()
-      +processReturnedRecipes()
-    }
-    class RecipesRepository:::repository {
-      +listRecipes()
-      +findRecipeById()
-      +createRecipeReview()
-      +toggleRecipeFavorite()
-      +favoriteExists()
-      +toggleRecipeUsage()
-      +usageExists()
-    }
-    class RecipesValidator:::validator {
-      +normalizePositiveInteger()
-      +validateListRecipesInput()
-      +validatePositiveInteger()
-      +validateReviewInput()
-    }
-    class RecipesRoutes:::routes {
-      +GET /
-      +GET /favorites
-      +GET /used
-      +GET /:id
-      +POST /:id/reviews
-      +POST /:id/favorite
-      +POST /:id/usage
-    }
-  }
+namespace diary {
 
-  AuthRoutes --> AuthController
-  AuthController --> AuthService
-  AuthService --> GoalsService
+class DiaryController {
+  +createEntry()
+  +getSummary()
+  +listDiaryEntries()
+  +getDiaryEntryById()
+  +createDiaryEntryItem()
+  +updateDiaryEntryItem()
+  +deleteEntry()
+  +deleteEntryItem()
+  +getDashboard()
+  +createEntryWithRecipe()
+  +createRecipeAsDiaryEntryItem()
+}
 
-  ClientRoutes --> ClientController
-  ClientController --> ClientService
-  ClientController --> ClientValidator
-  ClientService --> ClientRepository
+class DiaryService {
+  +createDiaryEntry()
+  +getNutritionSummary()
+  +getWeeklyCaloryTrend()
+  +listDiaryEntries()
+  +getDiaryEntryById()
+  +createDiaryEntryItem()
+  +createCustomFoodAndGetPortionId()
+  +createFoodItem()
+  +createFoodPortion()
+  +triggerGoalEvaluation()
+  +updateDiaryEntryItem()
+  +deleteExistingDiaryEntry()
+  +deleteExistingDiaryEntryItem()
+  +getDashboardDataForSubscriber()
+  +createRecipeAsDiaryEntryItemService()
+  +getRecommendedRecipes()
+  +toNumber()
+  +getSummaryRange()
+}
 
-  DiaryRoutes --> DiaryController
-  DiaryController --> DiaryService
-  DiaryController --> DiaryValidator
-  DiaryService --> DiaryRepository
-  DiaryService --> GoalsService
-  DiaryService --> GoalsRepository
-  DiaryService --> RecipesRepository
+class DiaryRepository {
+  +insertDiaryEntry()
+  +fetchSummaryData()
+  +listDiaryEntries()
+  +findDiaryEntryById()
+  +checkDiaryEntryOwnership()
+  +checkDiaryEntryItemOwnership()
+  +createDiaryEntryItem()
+  +updateDiaryEntryItem()
+  +deleteDiaryEntry()
+  +deleteDiaryEntryItem()
+  +getDaysLogged()
+  +insertFoodItem()
+  +insertFoodPortion()
+  +fetchWeeklyCalorieTrend()
+  +checkExistingFoodItemByExternalId()
+  +findRecipePortionForDiary()
+}
 
-  GoalsRoutes --> GoalsController
-  GoalsController --> GoalsService
-  GoalsController --> GoalsValidator
-  GoalsService --> GoalsRepository
+class DiaryValidator {
+  +getDiaryErrorStatus()
+  +normalizePositiveInteger()
+  +normalizePositiveNumber()
+  +validateCreateDiaryEntryInput()
+  +validateSummaryInput()
+  +validateListDisplay()
+  +validateEntryDetails()
+  +validateNewEntryDetails()
+  +validateUpdatedEntryItem()
+  +validateDeletedDiaryEntry()
+  +validateDeletedDiaryEntryItem()
+  +validateCreateFoodItemInput()
+  +validateCreateFoodPortionInput()
+  +validateUserIdForDashboard()
+  +validateCreateRecipeAsDiaryEntryItemInput()
+}
 
-  MealPlansRoutes --> MealPlansController
-  MealPlansController --> MealPlansService
-  MealPlansController --> MealPlansValidator
-  MealPlansService --> MealPlansRepository
+class DiaryRoutes {
+  +POST /entries -> createEntry()
+  +GET /summary -> getSummary()
+  +GET /entries -> listDiaryEntries()
+  +GET /entries/:id -> getDiaryEntryById()
+  +DELETE /entries/:id -> deleteEntry()
+  +POST /entries/:id/items -> createDiaryEntryItem()
+  +PATCH /entry-items/:itemId -> updateDiaryEntryItem()
+  +DELETE /entry-items/:itemId -> deleteEntryItem()
+  +GET /dashboard -> getDashboard()
+  +POST /entries/recipe/:recipeId -> createEntryWithRecipe()
+  +POST /entries/:id/recipe/:recipeId -> createRecipeAsDiaryEntryItem()
+}
 
-  ProfessionalRoutes --> ProfessionalController
-  ProfessionalController --> ProfessionalService
-  ProfessionalController --> ProfessionalValidator
-  ProfessionalService --> ProfessionalRepository
-  ProfessionalService --> DiaryService
-  ProfessionalService --> GoalsService
+}
 
-  RecipesRoutes --> RecipesController
-  RecipesController --> RecipesService
-  RecipesController --> RecipesValidator
-  RecipesService --> RecipesRepository
+namespace goals {
 
-  class AuthError
-  class UserNotFoundError
-  UserNotFoundError --|> AuthError
+class GoalsController {
+  +getGoals()
+  +updateGoal()
+  +deleteGoal()
+  +createGoal()
+  +listNutrients()
+  +toggleGoalDone()
+  +getGoalErrorStatus()
+}
+
+class GoalsService {
+  +getGoalsService()
+  +updateUserGoal()
+  +archiveUserGoal()
+  +createUserGoal()
+  +createGoalForSubscriber()
+  +ensureDefaultGoalsForUser()
+  +toggleGoalDoneForToday()
+  +listNutrientsService()
+  +evaluateGoalsForToday()
+  +toDateOnly()
+}
+
+class GoalsRepository {
+  +fetchGoals()
+  +findNutrientById()
+  +findNutrientByCode()
+  +listNutrients()
+  +findGoalByIdForSubscriber()
+  +archiveGoal()
+  +updateGoal()
+  +insertGoal()
+  +archiveGoalsForNutrient()
+  +findGuidelinesByDemographic()
+  +createManyGoals()
+  +findGoalCheckInByDate()
+  +createGoalCheckIn()
+  +updateGoalCheckIn()
+  +upsertGoalCheckIn()
+  +toDateOnly()
+}
+
+class GoalsValidator {
+  +getGoalErrorStatus()
+  +normalizePositiveInteger()
+  +normalizeNonNegativeNumber()
+  +normalizeDateOnly()
+  +normalizeSubscriberId()
+  +normalizeGoalId()
+  +normalizeBooleanQuery()
+  +normalizeGoalIncludeQuery()
+  +validateUpdateGoalInput()
+  +validateCreateGoalInput()
+}
+
+class GoalsRoutes {
+  +GET /nutrients -> listNutrients()
+  +GET / -> getGoals()
+  +PATCH / -> updateGoal()
+  +POST / -> createGoal()
+  +DELETE /:goalId -> deleteGoal()
+  +PATCH /:goalId/toggle-done -> toggleGoalDone()
+}
+
+}
+
+namespace meal_plans {
+
+class MealPlansController {
+  +createMealPlan()
+  +listMealPlans()
+  +getMealPlanById()
+  +addPlanItem()
+  +deleteMealPlan()
+  +removePlanItem()
+}
+
+class MealPlansService {
+  +createMealPlanService()
+  +listMealPlansService()
+  +getMealPlanByIdService()
+  +addPlanItemService()
+  +deleteMealPlanService()
+  +removePlanItemService()
+}
+
+class MealPlansRepository {
+  +createMealPlan()
+  +listMealPlans()
+  +getMealPlanById()
+  +deleteMealPlan()
+  +addPlanItem()
+  +removePlanItem()
+}
+
+class MealPlansValidator {
+  +getMealErrorStatusCode()
+  +validateCreateMealPlanInput()
+  +validateListMealPlansInput()
+  +validateGetMealPlanByIdInput()
+  +normalizePositiveInteger()
+  +validateDate()
+  +validatePlanItem()
+  +validateRemovePlanItemInput()
+}
+
+class MealPlansRoutes {
+  +POST / -> createMealPlan()
+  +GET / -> listMealPlans()
+  +GET /:planId -> getMealPlanById()
+  +DELETE /:planId -> deleteMealPlan()
+  +POST /:planId/addItem -> addPlanItem()
+  +DELETE /:planId/items/:itemId -> removePlanItem()
+}
+
+}
+
+namespace professional {
+
+class ProfessionalController {
+  +setAsProfessional()
+  +inviteClient()
+  +listClients()
+  +removeClient()
+  +getClientSummary()
+  +getClientDashboard()
+  +sendMessage()
+  +listMessages()
+  +setGoal()
+  +listGoals()
+  +listInvitations()
+  +shareRecipe()
+  +listSharedRecipes()
+}
+
+class ProfessionalService {
+  +setUserAsProfessional()
+  +inviteClientToProfessional()
+  +getProfessionalClients()
+  +removeProfessionalClient()
+  +ensureProfessionalClientRelation()
+  +getClientSummaryForProfessional()
+  +getClientDashboardForProfessional()
+  +sendMessageToClient()
+  +getMessagesWithClient()
+  +setGoalForClient()
+  +getClientGoalsForProfessional()
+  +shareRecipeWithClient()
+  +getSharedRecipes()
+}
+
+class ProfessionalRepository {
+  +updateRoleToProfessional()
+  +findProfessionalClientLink()
+  +createProfessionalClientLink()
+  +listProfessionalClients()
+  +deleteProfessionalClientLink()
+  +insertMessage()
+  +listMessages()
+  +createSharedRecipe()
+  +listSharedRecipes()
+}
+
+class ProfessionalValidator {
+  +getProfessionalErrorStatus()
+  +normalizePositiveInteger()
+  +validateProfessionalId()
+  +validateClientId()
+  +validateInviteClientInput()
+  +validateRelationshipInput()
+  +validateListClientsInput()
+  +validateSummaryInput()
+  +validateMessageInput()
+  +validateSetGoalInput()
+  +validateRecipeId()
+}
+
+class ProfessionalRoutes {
+  +PATCH /setAsProfessional -> setAsProfessional()
+  +POST /client-invitations -> inviteClient()
+  +GET /client-invitations -> listInvitations()
+  +GET /clients -> listClients()
+  +DELETE /clients/:clientId -> removeClient()
+  +GET /clients/:clientId/summary -> getClientSummary()
+  +GET /clients/:clientId/dashboard -> getClientDashboard()
+  +POST /clients/:clientId/messages -> sendMessage()
+  +GET /clients/:clientId/messages -> listMessages()
+  +POST /clients/:clientId/shared-recipes -> shareRecipe()
+  +GET /clients/:clientId/shared-recipes -> listSharedRecipes()
+  +POST /clients/:clientId/goals -> setGoal()
+  +GET /clients/:clientId/goals -> listGoals()
+}
+
+}
+
+namespace client {
+
+class ClientController {
+  +acceptInvitation()
+  +rejectInvitation()
+  +listProfessionals()
+  +removeProfessional()
+  +sendMessage()
+  +listMessages()
+  +listInvitations()
+  +listSharedRecipes()
+}
+
+class ClientService {
+  +acceptInvitationService()
+  +rejectInvitationService()
+  +listProfessionalsService()
+  +removeProfessionalService()
+  +sendMessageToProfessional()
+  +listMessagesService()
+  +ensureProfessionalClientRelation()
+  +listSharedRecipesService()
+}
+
+class ClientRepository {
+  +findProfessionalClientLink()
+  +acceptProfessionalInvitation()
+  +rejectProfessionalInvitation()
+  +listClientProfessionals()
+  +disableProfessionalClientLink()
+  +insertMessage()
+  +listMessages()
+  +listSharedRecipes()
+}
+
+class ClientValidator {
+  +getClientErrorStatus()
+  +normalizePositiveInteger()
+  +validateClientId()
+  +validateProfessionalId()
+  +validateClientProfessionalInput()
+  +validateMessageInput()
+}
+
+class ClientRoutes {
+  +POST /client-invitations/:professionalId/accept -> acceptInvitation()
+  +POST /client-invitations/:professionalId/reject -> rejectInvitation()
+  +GET /client-invitations -> listInvitations()
+  +GET /professionals -> listProfessionals()
+  +DELETE /professionals/:professionalId -> removeProfessional()
+  +GET /professionals/:professionalId/shared-recipes -> listSharedRecipes()
+  +POST /professionals/:professionalId/messages -> sendMessage()
+  +GET /professionals/:professionalId/messages -> listMessages()
+}
+
+}
+
+namespace recipes {
+
+class RecipesController {
+  +listRecipes()
+  +getRecipeById()
+  +submitRecipeReview()
+  +toggleRecipeFavorite()
+  +toggleRecipeUsage()
+  +getFavoriteRecipes()
+  +getUsedRecipes()
+}
+
+class RecipesService {
+  +listRecipesService()
+  +getRecipeByIdService()
+  +submitRecipeReviewService()
+  +toggleRecipeFavoriteService()
+  +toggleRecipeUsageService()
+  +getFavoriteRecipesService()
+  +getUsedRecipesService()
+  +processReturnedRecipes()
+}
+
+class RecipesRepository {
+  +listRecipes()
+  +findRecipeById()
+  +createRecipeReview()
+  +toggleRecipeFavorite()
+  +favoriteExists()
+  +toggleRecipeUsage()
+  +usageExists()
+}
+
+class RecipesValidator {
+  +normalizePositiveInteger()
+  +validateListRecipesInput()
+  +validatePositiveInteger()
+  +validateReviewInput()
+}
+
+class RecipesRoutes {
+  +GET / -> listRecipes()
+  +GET /favorites -> getFavoriteRecipes()
+  +GET /used -> getUsedRecipes()
+  +GET /:id -> getRecipeById()
+  +POST /:id/reviews -> submitRecipeReview()
+  +POST /:id/favorite -> toggleRecipeFavorite()
+  +POST /:id/usage -> toggleRecipeUsage()
+}
+
+}
+
+class AuthError
+class UserNotFoundError
+
+UserNotFoundError --|> AuthError
+
+AuthController --> AuthService
+AuthRoutes --> AuthController
+AuthService --> GoalsService
+
+ClientController --> ClientService
+ClientController --> ClientValidator
+ClientRoutes --> ClientController
+ClientService --> ClientRepository
+
+DiaryController --> DiaryService
+DiaryController --> DiaryValidator
+DiaryRoutes --> DiaryController
+DiaryService --> DiaryRepository
+DiaryService --> GoalsRepository
+DiaryService --> GoalsService
+DiaryService --> RecipesRepository
+
+GoalsController --> GoalsService
+GoalsController --> GoalsValidator
+GoalsRoutes --> GoalsController
+GoalsService --> GoalsRepository
+
+MealPlansController --> MealPlansService
+MealPlansController --> MealPlansValidator
+MealPlansRoutes --> MealPlansController
+MealPlansService --> MealPlansRepository
+
+ProfessionalController --> ProfessionalService
+ProfessionalController --> ProfessionalValidator
+ProfessionalRoutes --> ProfessionalController
+ProfessionalService --> DiaryService
+ProfessionalService --> GoalsService
+ProfessionalService --> ProfessionalRepository
+
+RecipesController --> RecipesService
+RecipesController --> RecipesValidator
+RecipesRoutes --> RecipesController
+RecipesService --> RecipesRepository
 ```

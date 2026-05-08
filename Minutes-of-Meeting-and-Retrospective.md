@@ -194,12 +194,6 @@
   * Continue connecting frontend with the remaining backend routing logic
   * Unit and integration testing (from restrospective notes)
 
-## Easter break (virtual checkpoints and progress)
-* Regular checkpoints made weekly as milestones in frontend and backend development
-* Work on the improvement actions outlined in meeting retrospective
-* Frontend and backend had developments over Easter
-* Linter was set up to automatically fix issues (see [Coding Standards](https://github.com/RahimovFarhad/Healthy_Eating/wiki/Coding-Standards) page)
-
 ## Meeting 7
 * Date: 28th April, 2026
 * Time: 12:13-12:49

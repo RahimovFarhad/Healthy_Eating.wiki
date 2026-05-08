@@ -1,4 +1,4 @@
-# Persona 8: Nanami
+# Persona 8: Nanami (Low Motivation)
 
 ## Context & Role
 

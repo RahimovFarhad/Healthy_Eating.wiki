@@ -155,6 +155,10 @@
 ### Discussion Points
 * Backend members solved merge conflict in diary module
 * Discussed about the user dashboard front-page based on UI wireframe seen in meeting 4
+* Sprint 2
+  * Refine the features developed in sprint 1
+  * Start working on client and professional modules in backend
+  * Frontend development to link client and professional modules
 
 ### Follow-up Actions
 * Backend continue developing the modules

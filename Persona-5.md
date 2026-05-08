@@ -1,4 +1,4 @@
-# Persona 5: Olivia
+# Persona 5: Olivia (Professional)
 
 ## Context & Role
 

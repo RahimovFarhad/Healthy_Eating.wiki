@@ -1,4 +1,4 @@
-# Persona 6: Daniel
+# Persona 6: Daniel (Student - Weight Loss)
 
 ## Context & Role
 Daniel is a university student who has experienced gradual weight gain over the past two years due to irregular eating habits, late-night snacking, and limited physical activity. He does not engage in gym culture and finds it intimidating.

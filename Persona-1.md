@@ -40,27 +40,22 @@ Her workflow requires efficiency, accuracy, and strict adherence to UK dietary g
 
 ## User Stories
 
-### 1. Client Overview Dashboard
-As a registered dietitian,  
-I want to view all subscribed clients in a structured dashboard with risk flags,  
-So that I can quickly identify who needs urgent attention.  
-
-### 2. Trend Analysis
+### 1. Trend Analysis
 As a registered dietitian,  
 I want to view weekly and monthly nutrient trends for each client,  
 So that I can identify patterns without reviewing every entry.  
 
-### 3. Structured Feedback
+### 2. Structured Feedback
 As a registered dietitian,  
 I want to send structured and trackable feedback,  
 So that I can provide professional guidance and maintain records.  
 
-### 4. Goal Setting
+### 3. Goal Setting
 As a registered dietitian,  
 I want to set nutritional targets for clients,  
 So that I can quickly assess compliance.  
 
-### 5. Recipe Assignment
+### 4. Recipe Assignment
 As a registered dietitian,  
 I want to search and assign recipes,  
 So that clients can more easily follow dietary recommendations.  

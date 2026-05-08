@@ -36,6 +36,7 @@ The testing strategy was designed to ensure that project supports key persona jo
 | Olivia (Professional) | Easy recipes, calorie tracking, meal planning | `tests/recipes/`, `tests/diary/`, `tests/meal-plans/` | 
 | Daniel (Weight Loss) | Meal logging, progress tracking, motivation | `tests/diary/`, `tests/goals/` | 
 | Amir (Diabetes) | Safe food guidance, compliance tracking | `tests/diary/`, `tests/goals/`, `tests/professional/` | 
+| Nanami (Low motivation) | Low motivation, Goals setting, Habit tracking | `tests/goals/`, `tests/diary/` | 
 | All (Security) | Data privacy, secure authentication | `tests/auth/`, `tests/authorization/` | 
 
 ### How Testing Supports User Needs
@@ -139,6 +140,21 @@ The testing strategy ensures that:
 - "As a user, I can check with a healthcare provider to access my dietary data"
   - **Tests:** `tests/professional/professional.test.js` - Professional access to client data
   - **Coverage:** Authorization tests ensuring confidential and private data sharing 
+### Nanami (Low-Motivation)
+**User Stories Tested:**
+- "As a user with low motivation, I want to log meals quickly and easily"
+  - **Tests:** `tests/diary/diary.test.js` - Fast diary entry creation and retrieval  
+  - **Coverage:** Tests meal logging flows, diary item creation, and handling incomplete or invalid entries to ensure low-friction tracking.
+- "As a user, I want to receive positive and supportive feedback"
+  - **Tests:** `tests/goals/goals.service.unit.test.js` - Goal progress evaluation  
+  - **Coverage:** Tests goal tracking and progress calculations that support motivational feedback mechanisms and achievement monitoring.
+- "As a user, I want non-intrusive reminders"
+  - **Tests:** `tests/auth/auth.test.js` - Verification and notification-related flows  
+  - **Coverage:** Tests reminder-adjacent behaviours such as verification flows, refresh handling, and user notification pathways that support gentle engagement features.
+- "As a user, I want consistency without feeling pressured"
+  - **Tests:** `tests/diary/diary.service.unit.test.js`, `tests/diary/diary.validator.unit.test.js`  
+  - **Coverage:** Tests validation and error handling for diary interactions, ensuring the system remains forgiving and supportive during regular use.
+
 ### Security & Privacy (All Personas)
 **Cross-Cutting User Needs:**
 - Secure data protection

@@ -271,6 +271,12 @@ Daniel's specific need (hitting protein targets for lean muscle) is served by th
 
 Testing on the UI was conducted in multiple ways over the development of the project. Initially testing was just conducted on functionality of the site, but towards the end changes had to be made to consider WCAG compliance. User journey tests, accessibility and usability tests were all conducted by members of the group.
 Tools like WAVE Web accessibility tool was used to ensure there was no WCAG errors present anywhere on the website.
+<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/baca05a4-04c3-4f19-8007-366b08fbf3a9" />
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/0117485e-d6e8-4f14-8ddf-88e33ca0702b" />
+
+Manual testing was carried out across multiple screen sizes and browsers to ensure the interface remained functional and visually consistent. Feedback gathered during these sessions frequently resulted in iterative improvements to both the design and functionality of the frontend.
+Accessibility testing also became an important aspect of refinement. Areas such as colour contrast, button visibility, semantic structure, and keyboard navigation were reviewed and improved where necessary to better align with accessibility best practices and WCAG principles.
+The iterative nature of testing allowed usability issues to be identified early and reduced the likelihood of larger design problems emerging later in development.
 
 ### Automated Accessibility Testing
 

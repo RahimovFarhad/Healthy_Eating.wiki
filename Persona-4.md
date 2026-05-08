@@ -1,4 +1,4 @@
-# Persona 4: Margaret
+# Persona 4: Margaret (Retiree)
 
 ## Context & Role
 

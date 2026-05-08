@@ -10,7 +10,7 @@ Her workflow requires efficiency, accuracy, and strict adherence to UK dietary g
 - Limited time to review each client’s data  
 - Difficult to extract insights from large volumes of food diary entries  
 - Manual review of meals is inefficient and time-consuming  
-- Needs clear visibility of nutritional gaps (e.g., low zinc intake)  
+- Needs clear visibility of nutritional gaps (e.g., low fibre intake)  
 - Tracking client progress over time is not streamlined  
 
 ## Goals & Success Criteria

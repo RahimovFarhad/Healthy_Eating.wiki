@@ -115,7 +115,7 @@ As a group, we ensured that any naming conventions used in the code were descrip
 ## Comments
 
 - Comments left in the code should be used to briefly explain the functionality of a certain implementation when it is not clear by just looking at it. 
-- Rather than having lengthy comments for every function, we ensured the naming convention was appropriate. Since every function performs a specific action within the code, the naming was based on that rather than a random one. 
+- Following the KDoc specification's recommendation, the JS equivalent rule from JSDoc was applied to the codebase, as KDoc is exclusive to Kotlin. All functions, classes and methods are documented using the JSDoc comment blocks, including `@param`,`@returns` and `@throws`. 
 
 ## Debugging
 
